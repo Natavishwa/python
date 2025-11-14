@@ -1,0 +1,5 @@
+age = 30
+if age > 18:
+    print("the age above 18")
+    print("the above statement is True")
+print("end of prog")
